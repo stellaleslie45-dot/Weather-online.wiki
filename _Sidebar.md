@@ -6,7 +6,7 @@
 **⚙️ Configuration**
 
 * [Installation](Installation)
-* [Configuration](Configuration)
+* [Utilisation](Utilisation)
 
 **📚 Référence**
 
