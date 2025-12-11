@@ -4,7 +4,7 @@
 
 ## 📚 Documentation
 
-- [🚀 Getting Started](Getting-Started)
+- [🚀 Getting-started](Getting-Started)
 - [⚙️ Installation](Installation)
 - [🔧 Configuration](Configuration)
 - [📖 API Reference](API-Reference)
