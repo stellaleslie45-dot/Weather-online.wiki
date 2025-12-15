@@ -53,12 +53,14 @@ Votre interface locale est disponible ici :
 ⬅ Retour à la Home
 ---
 
-# ✅ *PAGE : Usage*
-
+## ✅ *PAGE : Usage*
+```bash
 markdown
-# 🖥 Utilisation – WeatherOnline
+```
 
-Cette page décrit comment utiliser WeatherOnline pour consulter la météo, effectuer une recherche ou afficher les prévisions.
+## 🖥 Utilisation – WeatherOnline
+
+>Cette page décrit comment utiliser WeatherOnline pour consulter la météo, effectuer une recherche ou afficher les prévisions.
 
 ---
 
