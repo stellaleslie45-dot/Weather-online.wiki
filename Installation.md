@@ -50,10 +50,10 @@ npm start
 Votre interface locale est disponible ici :
 >http://localhost:4000
 
-⬅ Retour à la Home
+#### ⬅ Retour à la Home
 ---
 <br>
-<br>
+
 ## ✅ *PAGE : Usage*
 ```bash
 markdown
@@ -114,7 +114,7 @@ Humidité : 60%
 Vent : 8 km/h
 
 ℹ Conseils d’utilisation
-	•	Vérifiez bien l’orthographe des villes
-	•	Utilisez l’autocomplétion pour aller plus vite
-	•	Rafraîchissez les données toutes les 10 minutes
+- Vérifiez bien l’orthographe des villes
+- Utilisez l’autocomplétion pour aller plus vite
+- Rafraîchissez les données toutes les 10 minutes
 
