@@ -1,10 +1,10 @@
 # ⚙️ Installation - Weatheronline 
 
-cette page explique comment installer et configurer weatheronline , un outil permettant d'obtenir la météo en tant réel et les prévisions à 7 jours.
+Cette page explique comment installer et configurer weatheronline , un outil permettant d'obtenir la météo en tant réel et les prévisions à 7 jours.
 
 -----
 
-## 🧰 prérequis 
+## 🧰 Prérequis 
 
 Avant d'installer weatheronline, assurez-vous d'avoir
 
@@ -96,9 +96,9 @@ Vous verrez :
 
 Cliquez sur **Forecast** pour afficher :
 
-- température max/min  
-- condition météo  
-- pour chaque jour de la semaine  
+- Température max/min  
+- Condition météo  
+- Pour chaque jour de la semaine  
 
 ---
 
