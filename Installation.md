@@ -32,18 +32,23 @@ Recherchez une ville → la météo s’affiche.
 ```bash
 git clone https://github.com/votre-org/WeatherOnline.git
 cd WeatherOnline
+```
 
 2. Installer les dependances 
+```bash
 npm install
+```
 
 3. Ajouter votre clé API
+```bash
 API_KEY=VOTRE_CLE_API
-
+```
 4. Lancer l'application
+```bash
 npm start
-
+```
 Votre interface locale est disponible ici :
-http://localhost:4000
+>http://localhost:4000
 
 ⬅ Retour à la Home
 ---
@@ -96,8 +101,9 @@ Cliquez sur **Forecast** pour afficher :
 
 ## 🧪 Utilisation en ligne de commande (option développeur)
 
-bash
+```bash
 node weather.js "Paris"
+```
 
 Résultat:
 Paris - 21°C - Nuageux
