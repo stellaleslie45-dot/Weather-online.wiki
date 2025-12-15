@@ -52,9 +52,8 @@ Votre interface locale est disponible ici :
 
 ⬅ Retour à la Home
 ---
-
-
-
+<br>
+<br>
 ## ✅ *PAGE : Usage*
 ```bash
 markdown
